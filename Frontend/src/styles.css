@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-blue: #00386B;
+  --color-light-blue: #3ab7bf;
+  --color-secondary-yellow: #FFCA00;
+  --color-deep-yellow: #FFAA34;
+  --color-brand-green: #5E8C61;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #f3f4f6;
+  color: #111827;
+  font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
